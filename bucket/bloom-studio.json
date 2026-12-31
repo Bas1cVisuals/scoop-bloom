@@ -1,16 +1,16 @@
 {
-  "version": "3.1.2",
-  "description": "Ultra-lightweight (~2.57 MB) native Rust multi-monitor live wallpaper engine with D3D11 HLSL shaders and zero background browser bloat.",
+  "version": "3.2.0",
+  "description": "Ultra-lightweight (~2.75 MB) native Rust multi-monitor live wallpaper engine with D3D11 HLSL shaders, shared dual-monitor sync, folder auto-rotate, and zero background browser bloat.",
   "homepage": "https://bloomstudio.bas1cvisuals.online/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Bas1cVisuals/Bloom-Studio/releases/download/v3.1.2/Bloom-Studio-windows-x86_64.exe#/Bloom Studio.exe",
-      "hash": "c32c944d1b60e29a630430f3bd0d8f799b12815428585310402e2a7f6a13085b"
+      "url": "https://github.com/Bas1cVisuals/Bloom-Studio/releases/download/v3.2.0/Bloom-Studio-windows-x86_64.exe#/Bloom Studio.exe",
+      "hash": "c56f5c75255910f275175f4b58aaf31d52459e58dfc3ff25ba722580a0942fc2"
     },
     "arm64": {
-      "url": "https://github.com/Bas1cVisuals/Bloom-Studio/releases/download/v3.1.2/Bloom-Studio-windows-arm64.exe#/Bloom Studio.exe",
-      "hash": "765e03c434d3ba316b4b2ba8e0ee68f3b058ffd16208ce9a34ce4196ade54edf"
+      "url": "https://github.com/Bas1cVisuals/Bloom-Studio/releases/download/v3.2.0/Bloom-Studio-windows-arm64.exe#/Bloom Studio.exe",
+      "hash": "7ab00820afc547c45b152513557397aaa3c62af1e504d531f285c88c14e861c2"
     }
   },
   "bin": "Bloom Studio.exe",
